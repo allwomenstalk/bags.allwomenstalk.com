@@ -1,12 +1,12 @@
 ---
-title: "Iconic Bags You May Not Have Known 🤔 Were Inspired by Iconic Women ..."
+title: "Iconic Bags You May Not Have Known Were Inspired by Iconic Women ..."
 description: "Hermés Birkin Bag – Jane Birkin; Gucci Jackie Bag – Jackie (Kennedy) Onassis; Ballin Amal Bag – Amal Clooney; Gucci Bardot Bag – Bridget Bardot"
 url: "https://bags.allwomenstalk.com/iconic-bags-inspired-by-iconic-women/"
 category: "bags"
 last_updated: "2026-12-15"
 ---
 
-# Iconic Bags You May Not Have Known 🤔 Were Inspired by Iconic Women ...
+# Iconic Bags You May Not Have Known Were Inspired by Iconic Women ...
 
 Having something named after you is one definite sign you’re an icon – especially in the world of fashion. One of the most prevalent items named for style setters is the handbag. There have been a number of namesake bags down the years and the list is still being added to. Let’s lust after some iconic handbags.
 

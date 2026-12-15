@@ -1,12 +1,12 @@
 ---
-title: "The 2️⃣0️⃣1️⃣7️⃣ Spring Range of Bags from Coach is Awesome AF ..."
+title: "The Spring Range of Bags from Coach is Awesome AF ..."
 description: "Kelly Green with Fringe; Charms and Feathers and ...; Weaving; Simple with Snakeskin; Tiny Patches"
 url: "https://bags.allwomenstalk.com/the-2-0-1-7-spring-range-of-bags-from-coach-is-awesome-af/"
 category: "bags"
 last_updated: "2026-12-15"
 ---
 
-# The 2️⃣0️⃣1️⃣7️⃣ Spring Range of Bags from Coach is Awesome AF ...
+# The Spring Range of Bags from Coach is Awesome AF ...
 
 Have you seen the Spring 2017 bags from Coach? If not, pull up a chair, get comfortable, and start thinking of ways to rationalize buying every single one of these, because they're just all gorgeous AF, and you must have them. So much fringe, so many charms... let's have a look.
 
