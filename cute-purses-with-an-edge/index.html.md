@@ -75,15 +75,15 @@ I hate to say it, because the Better Half is already running out of closet space
 
 ## Related Posts
 
-- [tiny purses](https://bags.allwomenstalk.com/7-tiny-purses-with-big-style/)
-- [7 Funky Fringed Bags ...](https://bags.allwomenstalk.com/7-funky-fringed-bags/)
-- [vera bradley eloise](https://bags.allwomenstalk.com/8-colorful-vera-bradley-bags-for-spring-break/)
-- [colourful wallets](https://bags.allwomenstalk.com/colourful-wallets/)
-- [7 Colour Block Bags ...](https://bags.allwomenstalk.com/colour-block-bags/)
 - [9 Large Bags You'll Love to Take Anywhere with You...](https://bags.allwomenstalk.com/large-bags-youll-love-to-take-anywhere-with-you/)
+- [vera bradley eloise](https://bags.allwomenstalk.com/8-colorful-vera-bradley-bags-for-spring-break/)
 - [leopard print purse](https://bags.allwomenstalk.com/leopard-print-bags/)
-- [leather bag charms](https://bags.allwomenstalk.com/8-brilliant-bag-charms/)
+- [7 Colour Block Bags ...](https://bags.allwomenstalk.com/colour-block-bags/)
+- [7 Funky Fringed Bags ...](https://bags.allwomenstalk.com/7-funky-fringed-bags/)
 - [yl brand bags](https://bags.allwomenstalk.com/fabulously-chic-top-designer-bags-a-fashionista-should-have/)
+- [leather bag charms](https://bags.allwomenstalk.com/8-brilliant-bag-charms/)
+- [colourful wallets](https://bags.allwomenstalk.com/colourful-wallets/)
+- [tiny purses](https://bags.allwomenstalk.com/7-tiny-purses-with-big-style/)
 - [never is enough](https://bags.allwomenstalk.com/7-reasons-why-a-girl-can-never-have-enough-bags/)
 - [7 Cute Coin Purses ...](https://bags.allwomenstalk.com/7-cute-coin-purses/)
 - [9 Cute Clutch Bags ...](https://bags.allwomenstalk.com/9-cute-clutch-bags/)

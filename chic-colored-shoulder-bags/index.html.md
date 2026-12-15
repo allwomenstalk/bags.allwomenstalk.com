@@ -73,16 +73,16 @@ Top Image Source: [weheartit.com](https://weheartit.com/entry/23970660)
 
 ## Related Posts
 
-- [simple homemade clutch](https://lifestyle.allwomenstalk.com/pretty-clutch-bags-to-make/)
+- [colorful crossbody purse](https://bags.allwomenstalk.com/colorful-crossbody-bags/)
+- [collectorsweekly](https://allwomenstalk.com/designer-heaven-collectorsweekly-wrangles-hot-vintage-handbags/)
+- [raffia purses](https://bags.allwomenstalk.com/stylish-and-summery-raffia-bags/)
 - [coach c pattern layouts](https://bags.allwomenstalk.com/ways-to-tell-a-fake-coach-purse/)
 - [best designer evening bags](https://bags.allwomenstalk.com/classic-designer-bags-ideal-for-business-women/)
-- [colorful crossbody purse](https://bags.allwomenstalk.com/colorful-crossbody-bags/)
-- [designer bags at nordstrom](https://fashion.allwomenstalk.com/fabulous-designer-bags-under-300/)
-- [homemade college](https://lifestyle.allwomenstalk.com/sweet-diy-school-bags/)
-- [raffia purses](https://bags.allwomenstalk.com/stylish-and-summery-raffia-bags/)
+- [simple homemade clutch](https://lifestyle.allwomenstalk.com/pretty-clutch-bags-to-make/)
 - [net a porter mulberry](https://bags.allwomenstalk.com/designer-bags-to-obsess-over-this-summer/)
 - [should i buy chanel bag](https://fashion.allwomenstalk.com/good-reasons-to-buy-a-chanel-2-55-flap-bag/)
-- [collectorsweekly](https://allwomenstalk.com/designer-heaven-collectorsweekly-wrangles-hot-vintage-handbags/)
+- [designer bags at nordstrom](https://fashion.allwomenstalk.com/fabulous-designer-bags-under-300/)
+- [homemade college](https://lifestyle.allwomenstalk.com/sweet-diy-school-bags/)
 - [9 Cute Clutch Bags ...](https://bags.allwomenstalk.com/9-cute-clutch-bags/)
 - [8 Cute Crossbody Bags ...](https://bags.allwomenstalk.com/8-cute-crossbody-bags/)
 

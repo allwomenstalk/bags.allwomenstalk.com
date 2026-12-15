@@ -62,16 +62,16 @@ Top Image Source: [weheartit.com](https://weheartit.com/entry/11363140)
 
 ## Related Posts
 
-- [embellished handbag](https://bags.allwomenstalk.com/embellished-bags/)
-- [modcloth handbags](https://bags.allwomenstalk.com/7-beautiful-kiss-lock-bags-and-wallets/)
 - [tod's g bag](https://bags.allwomenstalk.com/7-chic-bags-by-tods/)
 - [7 Smashing Satchels ...](https://bags.allwomenstalk.com/7-smashing-satchels/)
-- [hello kitty tennis bag](https://bags.allwomenstalk.com/7-adorable-hello-kitty-handbags/)
-- [bright pink purses](https://bags.allwomenstalk.com/8-hot-pink-purses-i-wish-i-owned/)
-- [8 Adorable Weekend Bags ...](https://bags.allwomenstalk.com/adorable-weekend-bags/)
+- [modcloth handbags](https://bags.allwomenstalk.com/7-beautiful-kiss-lock-bags-and-wallets/)
 - [cute black clutch](https://bags.allwomenstalk.com/9-cute-clutch-bags/)
+- [embellished handbag](https://bags.allwomenstalk.com/embellished-bags/)
 - [8 Most Covetable Bags ...](https://bags.allwomenstalk.com/8-most-covetable-bags/)
+- [8 Adorable Weekend Bags ...](https://bags.allwomenstalk.com/adorable-weekend-bags/)
 - [what is pocketbook bingo](https://bags.allwomenstalk.com/designer-bags-i-would-never-ever-buy/)
+- [bright pink purses](https://bags.allwomenstalk.com/8-hot-pink-purses-i-wish-i-owned/)
+- [hello kitty tennis bag](https://bags.allwomenstalk.com/7-adorable-hello-kitty-handbags/)
 - [8 Great Bags by Deux Lux ...](https://bags.allwomenstalk.com/8-great-bags-by-deux-lux/)
 - [8 Cute Crossbody Bags ...](https://bags.allwomenstalk.com/8-cute-crossbody-bags/)
 

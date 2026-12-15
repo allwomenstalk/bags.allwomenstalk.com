@@ -70,16 +70,16 @@ Top Photo Source: [heycrazy.wordpress.com](https://heycrazy.wordpress.com/2011/0
 
 ## Related Posts
 
-- [7 Smashing Satchels ...](https://bags.allwomenstalk.com/7-smashing-satchels/)
-- [7 Trendy Laptop Bags ...](https://bags.allwomenstalk.com/7-trendy-laptop-bags/)
-- [dakota purse](https://bags.allwomenstalk.com/pretty-purses-by-melie-bianco/)
-- [hello kitty tennis bag](https://bags.allwomenstalk.com/7-adorable-hello-kitty-handbags/)
-- [modcloth handbags](https://bags.allwomenstalk.com/7-beautiful-kiss-lock-bags-and-wallets/)
-- [what is pocketbook bingo](https://bags.allwomenstalk.com/designer-bags-i-would-never-ever-buy/)
 - [embellished handbag](https://bags.allwomenstalk.com/embellished-bags/)
-- [oversized clutches](https://bags.allwomenstalk.com/gorgeous-oversized-clutches/)
 - [8 Most Covetable Bags ...](https://bags.allwomenstalk.com/8-most-covetable-bags/)
+- [hello kitty tennis bag](https://bags.allwomenstalk.com/7-adorable-hello-kitty-handbags/)
+- [dakota purse](https://bags.allwomenstalk.com/pretty-purses-by-melie-bianco/)
+- [7 Smashing Satchels ...](https://bags.allwomenstalk.com/7-smashing-satchels/)
 - [8 Adorable Weekend Bags ...](https://bags.allwomenstalk.com/adorable-weekend-bags/)
+- [modcloth handbags](https://bags.allwomenstalk.com/7-beautiful-kiss-lock-bags-and-wallets/)
+- [oversized clutches](https://bags.allwomenstalk.com/gorgeous-oversized-clutches/)
+- [7 Trendy Laptop Bags ...](https://bags.allwomenstalk.com/7-trendy-laptop-bags/)
+- [what is pocketbook bingo](https://bags.allwomenstalk.com/designer-bags-i-would-never-ever-buy/)
 - [8 Gorgeous Tiffany Handbags ...](https://bags.allwomenstalk.com/8-gorgeous-tiffany-handbags/)
 - [8 Gorgeous Chloé Handbags ...](https://bags.allwomenstalk.com/8-gorgeous-chloe-handbags/)
 

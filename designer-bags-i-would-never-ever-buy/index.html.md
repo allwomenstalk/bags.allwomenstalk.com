@@ -58,16 +58,16 @@ Top Image Source: [weheartit.com](https://weheartit.com/entry/15485046)
 
 ## Related Posts
 
-- [dakota purse](https://bags.allwomenstalk.com/pretty-purses-by-melie-bianco/)
-- [8 Most Covetable Bags ...](https://bags.allwomenstalk.com/8-most-covetable-bags/)
 - [hello kitty tennis bag](https://bags.allwomenstalk.com/7-adorable-hello-kitty-handbags/)
-- [oversized clutches](https://bags.allwomenstalk.com/gorgeous-oversized-clutches/)
-- [7 Smashing Satchels ...](https://bags.allwomenstalk.com/7-smashing-satchels/)
 - [modcloth handbags](https://bags.allwomenstalk.com/7-beautiful-kiss-lock-bags-and-wallets/)
+- [8 Most Covetable Bags ...](https://bags.allwomenstalk.com/8-most-covetable-bags/)
 - [8 Adorable Weekend Bags ...](https://bags.allwomenstalk.com/adorable-weekend-bags/)
-- [embellished handbag](https://bags.allwomenstalk.com/embellished-bags/)
 - [little black bags](https://bags.allwomenstalk.com/lovely-little-bags-for-your-lbd/)
 - [7 Trendy Laptop Bags ...](https://bags.allwomenstalk.com/7-trendy-laptop-bags/)
+- [7 Smashing Satchels ...](https://bags.allwomenstalk.com/7-smashing-satchels/)
+- [embellished handbag](https://bags.allwomenstalk.com/embellished-bags/)
+- [oversized clutches](https://bags.allwomenstalk.com/gorgeous-oversized-clutches/)
+- [dakota purse](https://bags.allwomenstalk.com/pretty-purses-by-melie-bianco/)
 - [7 Reasons Why a Girl Can Never Have Enough Bags .....](https://bags.allwomenstalk.com/7-reasons-why-a-girl-can-never-have-enough-bags/)
 - [9 Signs Your Frenemy's Designer Bag is Fake ...](https://allwomenstalk.com/10-ways-to-spot-a-fake-designer-bag/)
 
