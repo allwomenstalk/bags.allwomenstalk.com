@@ -3,7 +3,7 @@ title: "7 Iconic Bags Named after Celebrities ..."
 description: "Hermès ‘Birkin’ Bag; Hermès ‘Kelly’ Bag; Marc Jacobs ‘Stam’ Bag; Mulberry ‘Alexa’ Bag; Luella ‘Gisele’ Bag"
 url: "https://bags.allwomenstalk.com/iconic-bags-named-after-celebrities/"
 category: "bags"
-last_updated: "2026-12-15"
+last_updated: "2026-12-16"
 ---
 
 # 7 Iconic Bags Named after Celebrities ...
@@ -56,16 +56,16 @@ These are just a few iconic bags that have been named after celebrities. Certain
 
 ## Related Posts
 
-- [how to style bags with outfits](https://bags.allwomenstalk.com/stylish-bucket-bags-to-top-off-your-slouchy-outfits-with/)
-- [art deco clutch](https://bags.allwomenstalk.com/daring-art-deco-inspired-clutches/)
-- [kate spade bag pink](https://bags.allwomenstalk.com/to-die-for-bags-from-kate-spade/)
-- [carhartt backpack 28l](https://fashion.allwomenstalk.com/alternatives-to-a-backpack-for-class/)
-- [essentials to keep in your purse](https://bags.allwomenstalk.com/essential-items-to-keep-in-your-purse-at-all-times/)
-- [boy diaper bags](https://parenting.allwomenstalk.com/cute-alternatives-to-diaper-bags/)
 - [cutting implements drawing](https://diy.allwomenstalk.com/bag-making-essentials-for-beginners/)
-- [envelope clutch pattern](https://diy.allwomenstalk.com/elegant-and-stylish-diy-envelope-clutches/)
+- [art deco clutch](https://bags.allwomenstalk.com/daring-art-deco-inspired-clutches/)
+- [carhartt backpack 28l](https://fashion.allwomenstalk.com/alternatives-to-a-backpack-for-class/)
 - [sewing must haves](https://diy.allwomenstalk.com/must-haves-for-anyone-who-wants-to-sew-bags/)
+- [how to style bags with outfits](https://bags.allwomenstalk.com/stylish-bucket-bags-to-top-off-your-slouchy-outfits-with/)
+- [essentials to keep in your purse](https://bags.allwomenstalk.com/essential-items-to-keep-in-your-purse-at-all-times/)
 - [what should you carry in your wallet](https://lifestyle.allwomenstalk.com/handy-things-to-carry-in-your-wallet/)
+- [boy diaper bags](https://parenting.allwomenstalk.com/cute-alternatives-to-diaper-bags/)
+- [envelope clutch pattern](https://diy.allwomenstalk.com/elegant-and-stylish-diy-envelope-clutches/)
+- [kate spade bag pink](https://bags.allwomenstalk.com/to-die-for-bags-from-kate-spade/)
 - [7 Tiny Purses with Big Style ...](https://bags.allwomenstalk.com/7-tiny-purses-with-big-style/)
 - [7 Trendy Laptop Bags ...](https://bags.allwomenstalk.com/7-trendy-laptop-bags/)
 
