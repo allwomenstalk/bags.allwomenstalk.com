@@ -94,15 +94,15 @@ Which travel makeup bag was your favorite? Do you own any of these bags and abso
 
 ## Related Posts
 
-- [skincare for gym-goers](https://beauty.allwomenstalk.com/sweat-proof-beauty-products-to-take-to-the-gym/)
-- [color riche stylo smoky timeless spark](https://beauty.allwomenstalk.com/best-budget-beauty-brands/)
-- [must haves for festivals](https://beauty.allwomenstalk.com/beauty-must-haves-for-music-festivals/)
-- [kylie jenner skincare products](https://skincare.allwomenstalk.com/beauty-products-kylie-jenner-uses/)
-- [what all do you need for makeup](https://makeup.allwomenstalk.com/basic-makeup-essentials-for-beginners/)
-- [best affordable highlighters](https://makeup.allwomenstalk.com/affordable-highlighters-under-30/)
 - [dessert palette](https://makeup.allwomenstalk.com/dessert-inspired-eyeshadow-palettes/)
 - [kylie jenner funny picture](https://makeup.allwomenstalk.com/facts-about-kylie-jenners-cosmetic-business/)
+- [what all do you need for makeup](https://makeup.allwomenstalk.com/basic-makeup-essentials-for-beginners/)
+- [color riche stylo smoky timeless spark](https://beauty.allwomenstalk.com/best-budget-beauty-brands/)
+- [skincare for gym-goers](https://beauty.allwomenstalk.com/sweat-proof-beauty-products-to-take-to-the-gym/)
+- [best affordable highlighters](https://makeup.allwomenstalk.com/affordable-highlighters-under-30/)
+- [must haves for festivals](https://beauty.allwomenstalk.com/beauty-must-haves-for-music-festivals/)
 - [fun makeup products](https://makeup.allwomenstalk.com/best-natural-makeup-products/)
+- [kylie jenner skincare products](https://skincare.allwomenstalk.com/beauty-products-kylie-jenner-uses/)
 - [chola makeup](https://makeup.allwomenstalk.com/the-history-of-cosmetics/)
 - [8 Essential Makeup Accessories ...](https://makeup.allwomenstalk.com/essential-makeup-accessories/)
 - [12 Things to Have in Your Make-up Bag ...](https://allwomenstalk.com/12-things-to-have-in-your-make-up-bag/)

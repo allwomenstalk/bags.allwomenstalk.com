@@ -79,16 +79,16 @@ Top Image Source: [weheartit.com](https://weheartit.com/entry/26341494)
 
 ## Related Posts
 
-- [should i buy chanel bag](https://fashion.allwomenstalk.com/good-reasons-to-buy-a-chanel-2-55-flap-bag/)
-- [coach c pattern layouts](https://bags.allwomenstalk.com/ways-to-tell-a-fake-coach-purse/)
-- [chic shoulder bags](https://bags.allwomenstalk.com/chic-colored-shoulder-bags/)
-- [collectorsweekly](https://allwomenstalk.com/designer-heaven-collectorsweekly-wrangles-hot-vintage-handbags/)
 - [simple homemade clutch](https://lifestyle.allwomenstalk.com/pretty-clutch-bags-to-make/)
-- [thomas wylde bag](https://lifestyle.allwomenstalk.com/amazing-u-handbag-tutorials/)
+- [coach c pattern layouts](https://bags.allwomenstalk.com/ways-to-tell-a-fake-coach-purse/)
 - [raffia purses](https://bags.allwomenstalk.com/stylish-and-summery-raffia-bags/)
+- [collectorsweekly](https://allwomenstalk.com/designer-heaven-collectorsweekly-wrangles-hot-vintage-handbags/)
+- [thomas wylde bag](https://lifestyle.allwomenstalk.com/amazing-u-handbag-tutorials/)
+- [should i buy chanel bag](https://fashion.allwomenstalk.com/good-reasons-to-buy-a-chanel-2-55-flap-bag/)
 - [colorful crossbody purse](https://bags.allwomenstalk.com/colorful-crossbody-bags/)
-- [net a porter mulberry](https://bags.allwomenstalk.com/designer-bags-to-obsess-over-this-summer/)
+- [chic shoulder bags](https://bags.allwomenstalk.com/chic-colored-shoulder-bags/)
 - [designer bags at nordstrom](https://fashion.allwomenstalk.com/fabulous-designer-bags-under-300/)
+- [net a porter mulberry](https://bags.allwomenstalk.com/designer-bags-to-obsess-over-this-summer/)
 - [9 Cute Clutch Bags ...](https://bags.allwomenstalk.com/9-cute-clutch-bags/)
 - [9 Designer Clutch Bags to Fall in Love with ...](https://bags.allwomenstalk.com/designer-clutch-bags-to-fall-in-love-with/)
 
