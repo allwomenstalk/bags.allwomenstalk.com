@@ -3,7 +3,7 @@ title: "Embracing Floral Elegance: The Louis Vuitton x Murakami Collection"
 description: "A Blossoming Collaboration; Fashion Meets Art"
 url: "https://bags.allwomenstalk.com/louis-vuitton-murakami-floral-collection/"
 category: "bags"
-last_updated: "2026-12-16"
+last_updated: "2026-12-17"
 ---
 
 # Embracing Floral Elegance: The Louis Vuitton x Murakami Collection
