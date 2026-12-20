@@ -3,7 +3,7 @@ title: "When RIMOWA Meets Sydney's Shores..."
 description: "Early-Morning Beach Vibes; Art Deco Delights; Native Flora and Fauna; Ocean Pools and Horizons; Embracing the Coastal Lifestyle"
 url: "https://bags.allwomenstalk.com/rimowa-captures-the-spirit-of-sydney-in-new-horizons-series/"
 category: "bags"
-last_updated: "2026-12-17"
+last_updated: "2026-12-20"
 ---
 
 # When RIMOWA Meets Sydney's Shores...

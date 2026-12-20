@@ -3,7 +3,7 @@ title: "Why Everyone Is Obsessed with Kate Spade’s Duo Clutch This Season ..."
 description: "The Effortless Cool of Charli D’Amelio and the Duo Clutch; Why the Duo Clutch Is Suddenly Everywhere; Making It Your Own: Styling Inspiration"
 url: "https://bags.allwomenstalk.com/kate-spade-duo-clutch-style/"
 category: "bags"
-last_updated: "2026-12-17"
+last_updated: "2026-12-20"
 ---
 
 # Why Everyone Is Obsessed with Kate Spade’s Duo Clutch This Season ...
