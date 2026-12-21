@@ -1,12 +1,12 @@
 ---
-title: "7 Colour Block Bags ..."
-description: "Meredith Wendell Bucket Leather and Canvas Shoulder Bag; ASOS Leather Colour Block Satchel; ASOS Colour Block Flat Lock Bag"
+title: "7 Colour Block Bags"
+description: "Colour block bags are a simple way to add a contemporary twist to an outfit."
 url: "https://bags.allwomenstalk.com/colour-block-bags/"
 category: "bags"
-last_updated: "2026-12-20"
+last_updated: "2022-07-25"
 ---
 
-# 7 Colour Block Bags ...
+# 7 Colour Block Bags
 
 Colour block bags are a simple way to add a contemporary twist to an outfit. They’re also an ideal way to incorporate the colour blocking trend into your wardrobe. For maximum impact, choose bags with clashing colours. For something more subtle, a bag with a neutral block colour is an ideal way to tone it down. Check out the following colour block bags.
 
@@ -60,18 +60,18 @@ Top image source: [images.asos.com](http://images.asos.com/inv/media/1/8/0/2/158
 
 ## Related Posts
 
-- [8 Fab Studded Bags ...](https://bags.allwomenstalk.com/fab-studded-bags/)
-- [modcloth handbags](https://bags.allwomenstalk.com/marvellous-mini-bags/)
-- [8 Handbag Styles to Compliment Your Body Type ...](https://bags.allwomenstalk.com/8-handbag-styles-to-compliment-your-body-type/)
-- [penny bag meaning](https://bags.allwomenstalk.com/timeless-classic-designer-bags-to-invest-in/)
-- [9 Large Bags You'll Love to Take Anywhere with You...](https://bags.allwomenstalk.com/large-bags-youll-love-to-take-anywhere-with-you/)
+- [9 Large Bags You'll Love to Take Anywhere with You](https://bags.allwomenstalk.com/large-bags-youll-love-to-take-anywhere-with-you/)
 - [tiny purses](https://bags.allwomenstalk.com/7-tiny-purses-with-big-style/)
 - [colourful wallets](https://bags.allwomenstalk.com/colourful-wallets/)
-- [Top 9 Designer Bags on Sale ...](https://bags.allwomenstalk.com/top-designer-bags-on-sale/)
 - [advantages of bag](https://bags.allwomenstalk.com/7-advantages-of-huge-bags/)
-- [9 Really Cool Overnight Bags ...](https://bags.allwomenstalk.com/overnight-bags/)
-- [7 Great Big Bags ...](https://bags.allwomenstalk.com/7-great-big-bags/)
-- [7 Chic Bags by Tod's ...](https://bags.allwomenstalk.com/7-chic-bags-by-tods/)
+- [8 Handbag Styles to Compliment Your Body Type](https://bags.allwomenstalk.com/8-handbag-styles-to-compliment-your-body-type/)
+- [8 Fab Studded Bags](https://bags.allwomenstalk.com/fab-studded-bags/)
+- [9 Really Cool Overnight Bags](https://bags.allwomenstalk.com/overnight-bags/)
+- [Top 9 Designer Bags on Sale](https://bags.allwomenstalk.com/top-designer-bags-on-sale/)
+- [modcloth handbags](https://bags.allwomenstalk.com/marvellous-mini-bags/)
+- [penny bag meaning](https://bags.allwomenstalk.com/timeless-classic-designer-bags-to-invest-in/)
+- [7 Great Big Bags](https://bags.allwomenstalk.com/7-great-big-bags/)
+- [7 Chic Bags by Tod's](https://bags.allwomenstalk.com/7-chic-bags-by-tods/)
 
 ## Site Information
 

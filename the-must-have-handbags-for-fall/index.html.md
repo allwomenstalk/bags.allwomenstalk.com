@@ -1,12 +1,12 @@
 ---
-title: "The Must Have Handbags for Fall 2018 ..."
-description: "Full Pelt; Reptilia; Boxy; Around the Neck; Thick Chains"
+title: "The Must Have Handbags for Fall 2018"
+description: "With summer coming to an end and fall fast approaching, those of us who are fashion and trend conscious are all starting to look to those in the know for…"
 url: "https://bags.allwomenstalk.com/the-must-have-handbags-for-fall/"
 category: "bags"
-last_updated: "2026-12-20"
+last_updated: "2021-01-22"
 ---
 
-# The Must Have Handbags for Fall 2018 ...
+# The Must Have Handbags for Fall 2018
 
 With [summer coming to an end](https://lifestyle.allwomenstalk.com/reasons-why-you-shouldnt-be-upset-that-summer-is-coming-to-an-end/) and fall fast approaching, those of us who are fashion and trend conscious are all starting to look to those in the know for the inspiration and direction for this season’s latest looks and accessories. For a woman who is on the go and out of the house a lot, one particular accessory that tends to feel more important than the others has to be your handbag. You might not think that something as versatile as a handbag would need to change from season to season, but it wouldn’t be fashion if you didn’t have to mix things up every few months! Here is a list of some of the **must have handbags for fall 2018**!
 
@@ -43,17 +43,17 @@ It’s not just about the bag itself this fall, it’s also about the chain! In 
 ## Related Posts
 
 - [legit handbag](https://bags.allwomenstalk.com/legit-reasons-youre-obsessed-with-handbags/)
-- [designer hot pink purse](https://allwomenstalk.com/barbie-pink-designer-handbags/)
 - [i need to get a new bag](https://bags.allwomenstalk.com/why-you-need-to-treat-yourself-to-a-new-handbag/)
-- [chanel cruise 2020 denim bag](https://fashion.allwomenstalk.com/tips-to-taking-care-of-your-luxury-handbags/)
-- [what should a girl have in her backpack](https://bags.allwomenstalk.com/why-every-woman-should-have-a-backpack/)
 - [how to score bags](https://bags.allwomenstalk.com/how-to-score-the-best-deal-on-a-designer-bag/)
-- [A Bag Only a Mad Scientist Could Love ...](https://allwomenstalk.com/a-bag-only-a-mad-scientist-could-love/)
-- [bagosphere](https://allwomenstalk.com/bagosphere-buzz-i-like-your-bags/)
+- [what should a girl have in her backpack](https://bags.allwomenstalk.com/why-every-woman-should-have-a-backpack/)
+- [chanel cruise 2020 denim bag](https://fashion.allwomenstalk.com/tips-to-taking-care-of-your-luxury-handbags/)
 - [how to wear a sling purse](https://fashion.allwomenstalk.com/why-sling-bags-are-a-must-have-in-every-womans-wardrobe/)
-- [Help the Planet, Buy a Bag ...](https://allwomenstalk.com/help-the-planet-buy-a-bag/)
-- [9 Designer Clutch Bags to Fall in Love with ...](https://bags.allwomenstalk.com/designer-clutch-bags-to-fall-in-love-with/)
-- [Accessories Alert: the 30 Hottest Designer Handbag...](https://allwomenstalk.com/summer-designer-handbags-fashion-alert/)
+- [designer hot pink purse](https://allwomenstalk.com/barbie-pink-designer-handbags/)
+- [Help the Planet, Buy a Bag](https://allwomenstalk.com/help-the-planet-buy-a-bag/)
+- [A Bag Only a Mad Scientist Could Love](https://allwomenstalk.com/a-bag-only-a-mad-scientist-could-love/)
+- [bagosphere](https://allwomenstalk.com/bagosphere-buzz-i-like-your-bags/)
+- [9 Designer Clutch Bags to Fall in Love with](https://bags.allwomenstalk.com/designer-clutch-bags-to-fall-in-love-with/)
+- [Accessories Alert: the 30 Hottest Designer Handbags for This Season](https://allwomenstalk.com/summer-designer-handbags-fashion-alert/)
 
 ## Site Information
 

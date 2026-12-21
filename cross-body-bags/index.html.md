@@ -1,12 +1,12 @@
 ---
-title: "8 Cross-Body Bags ..."
-description: "Michael Michael Kors Hamilton Leather Corss-Body Bag; Topshop Black Patent Lock Contrast Handle Bag; Modcloth Case in Point Bag"
+title: "8 Cross-Body Bags"
+description: "Cross-body bags exude a street-smart kind of aesthetic. Larger, slouchy bags are an ideal way to top off a casual everyday outfit."
 url: "https://bags.allwomenstalk.com/cross-body-bags/"
 category: "bags"
-last_updated: "2026-12-20"
+last_updated: "2022-08-03"
 ---
 
-# 8 Cross\-Body Bags ...
+# 8 Cross\-Body Bags
 
 Cross-body bags exude a street-smart kind of aesthetic. Larger, slouchy bags are an ideal way to top off a casual everyday outfit. Smaller cross-body bags look great paired with a dressy evening outfit. There are a range of styles and sizes available. Take a look at just a few versatile cross-body bags below.
 
@@ -70,18 +70,18 @@ There are a variety of cross-body bags to suit all tastes and budgets. These are
 
 ## Related Posts
 
-- [cute black clutch](https://bags.allwomenstalk.com/9-cute-clutch-bags/)
-- [what is pocketbook bingo](https://bags.allwomenstalk.com/designer-bags-i-would-never-ever-buy/)
-- [tod's g bag](https://bags.allwomenstalk.com/7-chic-bags-by-tods/)
 - [chic luggage tags](https://bags.allwomenstalk.com/stylish-luggage-tags/)
-- [bright pink purses](https://bags.allwomenstalk.com/8-hot-pink-purses-i-wish-i-owned/)
-- [modcloth handbags](https://bags.allwomenstalk.com/7-beautiful-kiss-lock-bags-and-wallets/)
-- [bag under 50](https://bags.allwomenstalk.com/day-bags-for-under-50/)
-- [8 Most Covetable Bags ...](https://bags.allwomenstalk.com/8-most-covetable-bags/)
 - [dior earrings canada](https://bags.allwomenstalk.com/easy-ways-to-spot-a-fake-dior-bag/)
+- [bag under 50](https://bags.allwomenstalk.com/day-bags-for-under-50/)
+- [cute black clutch](https://bags.allwomenstalk.com/9-cute-clutch-bags/)
+- [tod's g bag](https://bags.allwomenstalk.com/7-chic-bags-by-tods/)
+- [bright pink purses](https://bags.allwomenstalk.com/8-hot-pink-purses-i-wish-i-owned/)
+- [what is pocketbook bingo](https://bags.allwomenstalk.com/designer-bags-i-would-never-ever-buy/)
+- [modcloth handbags](https://bags.allwomenstalk.com/7-beautiful-kiss-lock-bags-and-wallets/)
 - [hello kitty tennis bag](https://bags.allwomenstalk.com/7-adorable-hello-kitty-handbags/)
-- [8 Great Bags by Deux Lux ...](https://bags.allwomenstalk.com/8-great-bags-by-deux-lux/)
-- [8 Handbag Styles to Compliment Your Body Type ...](https://bags.allwomenstalk.com/8-handbag-styles-to-compliment-your-body-type/)
+- [8 Most Covetable Bags](https://bags.allwomenstalk.com/8-most-covetable-bags/)
+- [8 Great Bags by Deux Lux](https://bags.allwomenstalk.com/8-great-bags-by-deux-lux/)
+- [8 Handbag Styles to Compliment Your Body Type](https://bags.allwomenstalk.com/8-handbag-styles-to-compliment-your-body-type/)
 
 ## Site Information
 

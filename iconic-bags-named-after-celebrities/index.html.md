@@ -1,12 +1,12 @@
 ---
-title: "7 Iconic Bags Named after Celebrities ..."
-description: "Hermès ‘Birkin’ Bag; Hermès ‘Kelly’ Bag; Marc Jacobs ‘Stam’ Bag; Mulberry ‘Alexa’ Bag; Luella ‘Gisele’ Bag"
+title: "7 Iconic Bags Named after Celebrities"
+description: "There are many iconic bags named after celebrities."
 url: "https://bags.allwomenstalk.com/iconic-bags-named-after-celebrities/"
 category: "bags"
-last_updated: "2026-12-20"
+last_updated: "2025-11-05"
 ---
 
-# 7 Iconic Bags Named after Celebrities ...
+# 7 Iconic Bags Named after Celebrities
 
 There are many iconic bags named after celebrities. Celebrities and models have long been playing muses to fashion designers, so it only makes sense that they end up having some things named in their honour. Certain bags, like the ‘Birkin’ by Hermès or the ‘Stam’ by Marc Jacobs have become popular cult items. Take a look at the following list for more iconic bags named after celebrities.
 
@@ -56,18 +56,18 @@ These are just a few iconic bags that have been named after celebrities. Certain
 
 ## Related Posts
 
-- [envelope clutch pattern](https://diy.allwomenstalk.com/elegant-and-stylish-diy-envelope-clutches/)
-- [sewing must haves](https://diy.allwomenstalk.com/must-haves-for-anyone-who-wants-to-sew-bags/)
-- [how to style bags with outfits](https://bags.allwomenstalk.com/stylish-bucket-bags-to-top-off-your-slouchy-outfits-with/)
 - [boy diaper bags](https://parenting.allwomenstalk.com/cute-alternatives-to-diaper-bags/)
 - [art deco clutch](https://bags.allwomenstalk.com/daring-art-deco-inspired-clutches/)
-- [cutting implements drawing](https://diy.allwomenstalk.com/bag-making-essentials-for-beginners/)
 - [kate spade bag pink](https://bags.allwomenstalk.com/to-die-for-bags-from-kate-spade/)
-- [essentials to keep in your purse](https://bags.allwomenstalk.com/essential-items-to-keep-in-your-purse-at-all-times/)
 - [what should you carry in your wallet](https://lifestyle.allwomenstalk.com/handy-things-to-carry-in-your-wallet/)
+- [cutting implements drawing](https://diy.allwomenstalk.com/bag-making-essentials-for-beginners/)
+- [essentials to keep in your purse](https://bags.allwomenstalk.com/essential-items-to-keep-in-your-purse-at-all-times/)
+- [sewing must haves](https://diy.allwomenstalk.com/must-haves-for-anyone-who-wants-to-sew-bags/)
+- [envelope clutch pattern](https://diy.allwomenstalk.com/elegant-and-stylish-diy-envelope-clutches/)
+- [how to style bags with outfits](https://bags.allwomenstalk.com/stylish-bucket-bags-to-top-off-your-slouchy-outfits-with/)
 - [carhartt backpack 28l](https://fashion.allwomenstalk.com/alternatives-to-a-backpack-for-class/)
-- [7 Tiny Purses with Big Style ...](https://bags.allwomenstalk.com/7-tiny-purses-with-big-style/)
-- [7 Trendy Laptop Bags ...](https://bags.allwomenstalk.com/7-trendy-laptop-bags/)
+- [7 Tiny Purses with Big Style](https://bags.allwomenstalk.com/7-tiny-purses-with-big-style/)
+- [7 Trendy Laptop Bags](https://bags.allwomenstalk.com/7-trendy-laptop-bags/)
 
 ## Site Information
 

@@ -1,12 +1,12 @@
 ---
-title: "9 Bags for a Night on the Town ..."
-description: "Bourne Satin Clutch; Embellished Satin Clutch; Tasha “Jewel” Box Clutch; Glitter with Glamour Clutch; Aldo Crompond Evening Bag"
+title: "9 Bags for a Night on the Town"
+description: "As I think I've said before, I'm a … well, the nice way to put it is to say that I'm a purse connoisseur."
 url: "https://bags.allwomenstalk.com/bags-for-a-night-on-the-town/"
 category: "bags"
-last_updated: "2026-12-20"
+last_updated: "2022-08-03"
 ---
 
-# 9 Bags for a Night on the Town ...
+# 9 Bags for a Night on the Town
 
 As I think I've said before, I'm a … well, the nice way to put it is to say that I'm a purse connoisseur. I can't get enough of handbags, purses, shoulder bags, messenger bags, clutches – you name it, I've probably got at least one of them. I don't know why, I just like purses. I like having somewhere pretty to put my stuff. But although I have lots of purses, I don't really have anything suitable for evenings, when you don't want to be carrying around a huge bag, you know? So, to hopefully fix that, here are some great bags for a night on the town that I hope you'll like too!
 
@@ -77,18 +77,18 @@ Clearly, I found a lot of really pretty bags for a night on the town – and I t
 
 ## Related Posts
 
-- [bright pink purses](https://bags.allwomenstalk.com/8-hot-pink-purses-i-wish-i-owned/)
-- [8 Cross-Body Bags ...](https://bags.allwomenstalk.com/cross-body-bags/)
-- [what is pocketbook bingo](https://bags.allwomenstalk.com/designer-bags-i-would-never-ever-buy/)
-- [bag under 50](https://bags.allwomenstalk.com/day-bags-for-under-50/)
-- [tod's g bag](https://bags.allwomenstalk.com/7-chic-bags-by-tods/)
+- [8 Cross-Body Bags](https://bags.allwomenstalk.com/cross-body-bags/)
 - [chic luggage tags](https://bags.allwomenstalk.com/stylish-luggage-tags/)
-- [cute black clutch](https://bags.allwomenstalk.com/9-cute-clutch-bags/)
 - [dior earrings canada](https://bags.allwomenstalk.com/easy-ways-to-spot-a-fake-dior-bag/)
+- [bag under 50](https://bags.allwomenstalk.com/day-bags-for-under-50/)
+- [cute black clutch](https://bags.allwomenstalk.com/9-cute-clutch-bags/)
+- [tod's g bag](https://bags.allwomenstalk.com/7-chic-bags-by-tods/)
+- [bright pink purses](https://bags.allwomenstalk.com/8-hot-pink-purses-i-wish-i-owned/)
+- [what is pocketbook bingo](https://bags.allwomenstalk.com/designer-bags-i-would-never-ever-buy/)
 - [modcloth handbags](https://bags.allwomenstalk.com/7-beautiful-kiss-lock-bags-and-wallets/)
 - [hello kitty tennis bag](https://bags.allwomenstalk.com/7-adorable-hello-kitty-handbags/)
-- [9 Exciting Spring Break Destinations ...](https://travel.allwomenstalk.com/9-exciting-spring-break-destinations/)
-- [9 European Cities Not to Miss ...](https://travel.allwomenstalk.com/european-cities-not-to-miss/)
+- [9 Exciting Spring Break Destinations](https://travel.allwomenstalk.com/9-exciting-spring-break-destinations/)
+- [9 European Cities Not to Miss](https://travel.allwomenstalk.com/european-cities-not-to-miss/)
 
 ## Site Information
 

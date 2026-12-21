@@ -1,12 +1,12 @@
 ---
-title: "8 Great Bags by Deux Lux ..."
-description: "Deux Lux Bejeweled Crossbody Purse; Deux Lux Carryall Satchel; Deux Lux Studded Pouch; Deux Lux Wave Pleated Satchel; Deux Lux Messenger Backpack"
+title: "8 Great Bags by Deux Lux"
+description: "I’m a sucker for a pretty bag, always on the look-out for something new and exciting."
 url: "https://bags.allwomenstalk.com/8-great-bags-by-deux-lux/"
 category: "bags"
-last_updated: "2026-12-20"
+last_updated: "2022-08-03"
 ---
 
-# 8 Great Bags by Deux Lux ...
+# 8 Great Bags by Deux Lux
 
 I’m a sucker for a pretty bag, always on the look-out for something new and exciting. Right now, I’m in love with anything by Deux Lux, one of the ultra-hip brands carried at Urban Outfitters. There are so many I want! Here are 8 great bags by Deux Lux… they top my “I want” list right now…
 
@@ -63,18 +63,18 @@ That’s just a sampling of the marvelous line of bags by Deux Lux… and I love
 
 ## Related Posts
 
-- [cute black clutch](https://bags.allwomenstalk.com/9-cute-clutch-bags/)
-- [dior earrings canada](https://bags.allwomenstalk.com/easy-ways-to-spot-a-fake-dior-bag/)
-- [what is pocketbook bingo](https://bags.allwomenstalk.com/designer-bags-i-would-never-ever-buy/)
+- [9 Bags for a Night on the Town](https://bags.allwomenstalk.com/bags-for-a-night-on-the-town/)
+- [8 Cross-Body Bags](https://bags.allwomenstalk.com/cross-body-bags/)
 - [chic luggage tags](https://bags.allwomenstalk.com/stylish-luggage-tags/)
-- [8 Cross-Body Bags ...](https://bags.allwomenstalk.com/cross-body-bags/)
-- [9 Bags for a Night on the Town ...](https://bags.allwomenstalk.com/bags-for-a-night-on-the-town/)
-- [tod's g bag](https://bags.allwomenstalk.com/7-chic-bags-by-tods/)
+- [dior earrings canada](https://bags.allwomenstalk.com/easy-ways-to-spot-a-fake-dior-bag/)
 - [bag under 50](https://bags.allwomenstalk.com/day-bags-for-under-50/)
+- [cute black clutch](https://bags.allwomenstalk.com/9-cute-clutch-bags/)
+- [tod's g bag](https://bags.allwomenstalk.com/7-chic-bags-by-tods/)
 - [bright pink purses](https://bags.allwomenstalk.com/8-hot-pink-purses-i-wish-i-owned/)
+- [what is pocketbook bingo](https://bags.allwomenstalk.com/designer-bags-i-would-never-ever-buy/)
 - [modcloth handbags](https://bags.allwomenstalk.com/7-beautiful-kiss-lock-bags-and-wallets/)
-- [8 Brand Name Bags on Sale Now ...](https://bags.allwomenstalk.com/8-brand-name-bags-on-sale-now/)
-- [8 Most Covetable Bags ...](https://bags.allwomenstalk.com/8-most-covetable-bags/)
+- [8 Brand Name Bags on Sale Now](https://bags.allwomenstalk.com/8-brand-name-bags-on-sale-now/)
+- [8 Most Covetable Bags](https://bags.allwomenstalk.com/8-most-covetable-bags/)
 
 ## Site Information
 

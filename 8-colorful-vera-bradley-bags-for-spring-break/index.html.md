@@ -1,12 +1,12 @@
 ---
-title: "8 Colorful Vera Bradley Bags for Spring Break ..."
-description: "Vera Bradley Rachel; Vera Bradley Eloise; Vera Bradley Mandy; Vera Bradley Lizzy; Vera Bradley Hotsy Totsy Hobo"
+title: "8 Colorful Vera Bradley Bags for Spring Break"
+description: "It’s finally time for Spring Break, and I’ve already started setting aside all of the fun-in-the-sun goodies I’ll need for my holiday."
 url: "https://bags.allwomenstalk.com/8-colorful-vera-bradley-bags-for-spring-break/"
 category: "bags"
-last_updated: "2026-12-20"
+last_updated: "2022-08-02"
 ---
 
-# 8 Colorful Vera Bradley Bags for Spring Break ...
+# 8 Colorful Vera Bradley Bags for Spring Break
 
 It’s finally time for Spring Break, and I’ve already started setting aside all of the fun-in-the-sun goodies I’ll need for my holiday. I’ve got my sunglasses, swimsuit, sandals… now it’s time to choose a few cute new bags to carry! I love the new Vera Bradley Spring Break collection, so I’m sure to buy at least one of them, but which one? Here are 8 colorful Vera Bradley bags for Spring Break 2011.
 
@@ -63,18 +63,18 @@ With so many sweet and sassy Vera Bradley Spring Break 2011 bags, how is a girl 
 
 ## Related Posts
 
-- [9 Really Cool Overnight Bags ...](https://bags.allwomenstalk.com/overnight-bags/)
+- [7 Funky Fringed Bags](https://bags.allwomenstalk.com/7-funky-fringed-bags/)
 - [leather bag charms](https://bags.allwomenstalk.com/8-brilliant-bag-charms/)
-- [9 Large Bags You'll Love to Take Anywhere with You...](https://bags.allwomenstalk.com/large-bags-youll-love-to-take-anywhere-with-you/)
+- [7 Colour Block Bags](https://bags.allwomenstalk.com/colour-block-bags/)
+- [9 Large Bags You'll Love to Take Anywhere with You](https://bags.allwomenstalk.com/large-bags-youll-love-to-take-anywhere-with-you/)
 - [tiny purses](https://bags.allwomenstalk.com/7-tiny-purses-with-big-style/)
-- [7 Funky Fringed Bags ...](https://bags.allwomenstalk.com/7-funky-fringed-bags/)
 - [colourful wallets](https://bags.allwomenstalk.com/colourful-wallets/)
-- [8 Handbag Styles to Compliment Your Body Type ...](https://bags.allwomenstalk.com/8-handbag-styles-to-compliment-your-body-type/)
-- [8 Fab Studded Bags ...](https://bags.allwomenstalk.com/fab-studded-bags/)
 - [advantages of bag](https://bags.allwomenstalk.com/7-advantages-of-huge-bags/)
-- [7 Colour Block Bags ...](https://bags.allwomenstalk.com/colour-block-bags/)
-- [8 Cute Crossbody Bags ...](https://bags.allwomenstalk.com/8-cute-crossbody-bags/)
-- [8 Adorable Beach Totes ...](https://bags.allwomenstalk.com/adorable-beach-totes/)
+- [8 Handbag Styles to Compliment Your Body Type](https://bags.allwomenstalk.com/8-handbag-styles-to-compliment-your-body-type/)
+- [8 Fab Studded Bags](https://bags.allwomenstalk.com/fab-studded-bags/)
+- [9 Really Cool Overnight Bags](https://bags.allwomenstalk.com/overnight-bags/)
+- [8 Cute Crossbody Bags](https://bags.allwomenstalk.com/8-cute-crossbody-bags/)
+- [8 Adorable Beach Totes](https://bags.allwomenstalk.com/adorable-beach-totes/)
 
 ## Site Information
 

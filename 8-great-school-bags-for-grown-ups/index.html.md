@@ -1,12 +1,12 @@
 ---
-title: "8 Great School Bags for Grown-Ups ..."
-description: "From Uganda with Love Bag; Upwardly Mobile Satchel; Ice Cream Bag; Vacation Messenger Bag; Traveling Translator Satchel"
+title: "8 Great School Bags for Grown-Ups"
+description: "I’m an adult, nearly forty, a mother of two, but I’m also a college student."
 url: "https://bags.allwomenstalk.com/8-great-school-bags-for-grown-ups/"
 category: "bags"
-last_updated: "2026-12-20"
+last_updated: "2022-08-03"
 ---
 
-# 8 Great School Bags for Grown\-Ups ...
+# 8 Great School Bags for Grown\-Ups
 
 I’m an adult, nearly forty, a mother of two, but I’m also a college student. So I need a bag for all of my books, notebooks, and other school supplies, but I sure don’t want to carry something gaudy or immature, meant for a child or teen. I want something more sophisticated, something that says “life-long learner” rather than “sorority girl.” And I’ve finally found a few to choose from. Here are 8 great school bags for grown-ups, like me!
 
@@ -70,18 +70,18 @@ With so many gorgeous grown-up school bags, there’s no reason to carry somethi
 
 ## Related Posts
 
-- [7 Exceptionally Lovely Vintage Designer Bags You S...](https://bags.allwomenstalk.com/exceptionally-lovely-vintage-designer-bags-you-should-invest-in/)
 - [ladylike handbags](https://bags.allwomenstalk.com/7-ladylike-bags/)
+- [mulberry del rey bag](https://bags.allwomenstalk.com/best-mulberry-bags/)
+- [8 Big Bold Beach Bags](https://bags.allwomenstalk.com/big-bold-beach-bags/)
+- [9 Designer Clutch Bags to Fall in Love with](https://bags.allwomenstalk.com/designer-clutch-bags-to-fall-in-love-with/)
+- [7 Exceptionally Lovely Vintage Designer Bags You Should Invest in](https://bags.allwomenstalk.com/exceptionally-lovely-vintage-designer-bags-you-should-invest-in/)
 - [modcloth backpack](https://bags.allwomenstalk.com/7-great-big-bags/)
 - [deux lux out of business](https://bags.allwomenstalk.com/8-great-bags-by-deux-lux/)
-- [mulberry del rey bag](https://bags.allwomenstalk.com/best-mulberry-bags/)
-- [8 Big Bold Beach Bags ...](https://bags.allwomenstalk.com/big-bold-beach-bags/)
-- [9 Bags for a Night on the Town ...](https://bags.allwomenstalk.com/bags-for-a-night-on-the-town/)
+- [9 Bags for a Night on the Town](https://bags.allwomenstalk.com/bags-for-a-night-on-the-town/)
+- [8 Cross-Body Bags](https://bags.allwomenstalk.com/cross-body-bags/)
 - [chic luggage tags](https://bags.allwomenstalk.com/stylish-luggage-tags/)
-- [8 Cross-Body Bags ...](https://bags.allwomenstalk.com/cross-body-bags/)
-- [9 Designer Clutch Bags to Fall in Love with ...](https://bags.allwomenstalk.com/designer-clutch-bags-to-fall-in-love-with/)
-- [8 Most Covetable Bags ...](https://bags.allwomenstalk.com/8-most-covetable-bags/)
-- [8 Stylish Leather Satchels ...](https://bags.allwomenstalk.com/8-stylish-leather-satchels/)
+- [8 Most Covetable Bags](https://bags.allwomenstalk.com/8-most-covetable-bags/)
+- [8 Stylish Leather Satchels](https://bags.allwomenstalk.com/8-stylish-leather-satchels/)
 
 ## Site Information
 

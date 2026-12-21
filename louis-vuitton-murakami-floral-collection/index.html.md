@@ -1,9 +1,9 @@
 ---
 title: "Embracing Floral Elegance: The Louis Vuitton x Murakami Collection"
-description: "A Blossoming Collaboration; Fashion Meets Art"
+description: "Spring has officially sprung, and with it, the revival of floral fever! I mean, who doesn’t love a sprinkle of blooms to brighten their wardrobe?"
 url: "https://bags.allwomenstalk.com/louis-vuitton-murakami-floral-collection/"
 category: "bags"
-last_updated: "2026-12-20"
+last_updated: "2025-03-17"
 ---
 
 # Embracing Floral Elegance: The Louis Vuitton x Murakami Collection

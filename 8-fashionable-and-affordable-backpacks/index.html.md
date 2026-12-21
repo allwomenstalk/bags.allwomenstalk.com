@@ -1,12 +1,12 @@
 ---
-title: "8 Fashionable and Affordable Backpacks ..."
-description: "Asos Canvas Striped Rucksack; Asos Salt & Pepper Tweed 2 in 1 Backpack; Agnes B for Opening Ceremony Lolita Bag"
+title: "8 Fashionable and Affordable Backpacks"
+description: "Backpacks are becoming an increasingly fashionable choice of bag. Worn casually, these backpacks can help create a chic and laidback look."
 url: "https://bags.allwomenstalk.com/8-fashionable-and-affordable-backpacks/"
 category: "bags"
-last_updated: "2026-12-20"
+last_updated: "2022-08-02"
 ---
 
-# 8 Fashionable and Affordable Backpacks ...
+# 8 Fashionable and Affordable Backpacks
 
 Backpacks are becoming an increasingly fashionable choice of bag. Worn casually, these backpacks can help create a chic and laidback look. The ‘look’ is a nod to school days of old. Think canvas backpacks with leather trims and duffle designs. Designer options can be quite expensive, and finding quality backpacks online for under $100 can be harder than expected. Take a look at a few fashionable and affordable backpacks below.
 
@@ -69,18 +69,18 @@ It’s safe to say that not everyone will be a fan of this look. However, if you
 
 ## Related Posts
 
-- [7 Cute Bags by Deadworry ...](https://bags.allwomenstalk.com/7-cute-bags-by-deadworry/)
-- [shopruche](https://bags.allwomenstalk.com/beautiful-bags-from-shop-ruche/)
-- [best black evening bags](https://bags.allwomenstalk.com/dazzling-evening-bags/)
-- [yl brand bags](https://bags.allwomenstalk.com/fabulously-chic-top-designer-bags-a-fashionista-should-have/)
-- [hottest bags](https://bags.allwomenstalk.com/hottest-bag-trends-of-this-season/)
-- [never is enough](https://bags.allwomenstalk.com/7-reasons-why-a-girl-can-never-have-enough-bags/)
 - [coach ladies purses](https://bags.allwomenstalk.com/8-classic-coach-bags-i-love/)
+- [shopruche](https://bags.allwomenstalk.com/beautiful-bags-from-shop-ruche/)
+- [hottest bags](https://bags.allwomenstalk.com/hottest-bag-trends-of-this-season/)
+- [7 Ravishing Ruffle Detail Handbags from Ruche](https://bags.allwomenstalk.com/7-ravishing-ruffle-detail-handbags-from-ruche/)
+- [7 Cute Bags by Deadworry](https://bags.allwomenstalk.com/7-cute-bags-by-deadworry/)
+- [best black evening bags](https://bags.allwomenstalk.com/dazzling-evening-bags/)
 - [cutest purses](https://bags.allwomenstalk.com/cute-purses-with-an-edge/)
 - [leopard print purse](https://bags.allwomenstalk.com/leopard-print-bags/)
-- [7 Ravishing Ruffle Detail Handbags from Ruche ...](https://bags.allwomenstalk.com/7-ravishing-ruffle-detail-handbags-from-ruche/)
-- [8 Most Covetable Bags ...](https://bags.allwomenstalk.com/8-most-covetable-bags/)
-- [8 Stylish Leather Satchels ...](https://bags.allwomenstalk.com/8-stylish-leather-satchels/)
+- [yl brand bags](https://bags.allwomenstalk.com/fabulously-chic-top-designer-bags-a-fashionista-should-have/)
+- [never is enough](https://bags.allwomenstalk.com/7-reasons-why-a-girl-can-never-have-enough-bags/)
+- [8 Most Covetable Bags](https://bags.allwomenstalk.com/8-most-covetable-bags/)
+- [8 Stylish Leather Satchels](https://bags.allwomenstalk.com/8-stylish-leather-satchels/)
 
 ## Site Information
 

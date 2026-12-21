@@ -1,12 +1,12 @@
 ---
-title: "8 Daring Art Deco-Inspired Clutches ..."
-description: "Art Deco Trim Clutch; Metallic Mixed Strud Clutch; Inge Christopher Josephine B Elongated Clutch; RACHEL Rachel Roy Handbag, Deco Frame Clutch"
+title: "8 Daring Art Deco-Inspired Clutches"
+description: "With Baz Luhrmann’s 'Great Gatsby' in theaters now, there’s no better time to rock statement art deco clutches."
 url: "https://bags.allwomenstalk.com/daring-art-deco-inspired-clutches/"
 category: "bags"
-last_updated: "2026-12-20"
+last_updated: "2021-01-21"
 ---
 
-# 8 Daring Art Deco\-Inspired Clutches ...
+# 8 Daring Art Deco\-Inspired Clutches
 
 With Baz Luhrmann’s 'Great Gatsby' in theaters now, there’s no better time to rock statement art deco clutches. Whether you’re in the mood for classic neutrals or vibrant pops of color, there are gorgeously daring art deco clutches to suit your fancy. Here are 8 of my favorite finds, which can liven up any little black dress!
 
@@ -62,18 +62,18 @@ These are 8 of the trendiest deco-inspired clutches on the ‘Net. Which ones do
 
 ## Related Posts
 
-- [essentials to keep in your purse](https://bags.allwomenstalk.com/essential-items-to-keep-in-your-purse-at-all-times/)
-- [cutting implements drawing](https://diy.allwomenstalk.com/bag-making-essentials-for-beginners/)
-- [carhartt backpack 28l](https://fashion.allwomenstalk.com/alternatives-to-a-backpack-for-class/)
-- [snatch bag](https://lifestyle.allwomenstalk.com/tips-to-thwart-handbag-snatching-for-good/)
 - [kate spade bag pink](https://bags.allwomenstalk.com/to-die-for-bags-from-kate-spade/)
 - [what should you carry in your wallet](https://lifestyle.allwomenstalk.com/handy-things-to-carry-in-your-wallet/)
+- [cutting implements drawing](https://diy.allwomenstalk.com/bag-making-essentials-for-beginners/)
+- [essentials to keep in your purse](https://bags.allwomenstalk.com/essential-items-to-keep-in-your-purse-at-all-times/)
 - [sewing must haves](https://diy.allwomenstalk.com/must-haves-for-anyone-who-wants-to-sew-bags/)
-- [stylish shopper bag](https://bags.allwomenstalk.com/stylish-shopper-bags-roomy-enough-for-your-everyday-essentials/)
-- [how to style bags with outfits](https://bags.allwomenstalk.com/stylish-bucket-bags-to-top-off-your-slouchy-outfits-with/)
 - [envelope clutch pattern](https://diy.allwomenstalk.com/elegant-and-stylish-diy-envelope-clutches/)
-- [8 Gorgeous Tiffany Handbags ...](https://bags.allwomenstalk.com/8-gorgeous-tiffany-handbags/)
-- [7 Pretty Clutches ...](https://bags.allwomenstalk.com/7-pretty-clutches/)
+- [how to style bags with outfits](https://bags.allwomenstalk.com/stylish-bucket-bags-to-top-off-your-slouchy-outfits-with/)
+- [carhartt backpack 28l](https://fashion.allwomenstalk.com/alternatives-to-a-backpack-for-class/)
+- [stylish shopper bag](https://bags.allwomenstalk.com/stylish-shopper-bags-roomy-enough-for-your-everyday-essentials/)
+- [snatch bag](https://lifestyle.allwomenstalk.com/tips-to-thwart-handbag-snatching-for-good/)
+- [8 Gorgeous Tiffany Handbags](https://bags.allwomenstalk.com/8-gorgeous-tiffany-handbags/)
+- [7 Pretty Clutches](https://bags.allwomenstalk.com/7-pretty-clutches/)
 
 ## Site Information
 
