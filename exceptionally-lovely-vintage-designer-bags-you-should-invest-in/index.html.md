@@ -3,7 +3,7 @@ title: "7 Exceptionally Lovely Vintage Designer Bags You Should Invest in"
 description: "Buying Vintage Designer Bags instead of new styles means that you’ll get something rare, chic and durable for a price that’s usually significantly lower…"
 url: "https://bags.allwomenstalk.com/exceptionally-lovely-vintage-designer-bags-you-should-invest-in/"
 category: "bags"
-last_updated: "2022-07-28"
+last_updated: "2026-12-24"
 ---
 
 # 7 Exceptionally Lovely Vintage Designer Bags You Should Invest in
@@ -47,8 +47,6 @@ This gorgeous, classic satchel is, in my humble opinion, perfectly constructed a
 If you really want something that looks vintage but you don’t need another Vuitton (modern or vintage), take a look at this lovely, spacious vintage Celine bag! It’s big enough to be your work bag, can be worn in hand or on the shoulder plus it features two separate compartments (one on each side) which enable you to separate your personal and work-related items and access them quickly and easily.
 
 Are these vintage designer bags absolutely stunning? Do you love vintage designer bags, too and, if you do, which one would you like to add to your colletion?
-
-Top Image Source: [weheartit.com](https://weheartit.com/entry/15468143)
 
 ## Related Posts
 
