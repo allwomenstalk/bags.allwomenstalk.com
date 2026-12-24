@@ -3,7 +3,7 @@ title: "10 Fabulously Chic Top Designer Bags a Fashionista Should Have"
 description: "Top Designers Bags are all lust worthy items. I’m sure I’m not the only person who has dreamt about owning an Hermes Birkin bag or a vintage Chanel purse."
 url: "https://bags.allwomenstalk.com/fabulously-chic-top-designer-bags-a-fashionista-should-have/"
 category: "bags"
-last_updated: "2022-08-02"
+last_updated: "2026-12-24"
 ---
 
 # 10 Fabulously Chic Top Designer Bags a Fashionista Should Have
@@ -61,8 +61,6 @@ _ **Price:** $1445.00 at barneys.com_
 One of the more modern additions to this list, the Balenciaga City is all about creating a casual off-duty look. It gained popularity as being the ‘It’ bag of many a model and celebrity. As such, it quickly became one of the top designer bags on every fashionista’s radar.
 
 How many of these **top designer bags** did you recognise? While these **top designer bags** are all pricey, let’s not forget that they are luxury items. If you’re looking to invest in a classic designer handbag, then these are all worthwhile investments. What’s on your list of **top designer bags**?
-
-Top Image Source: _weheartit.com_
 
 ## Related Posts
 
