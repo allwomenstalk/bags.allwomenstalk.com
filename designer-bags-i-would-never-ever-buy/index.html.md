@@ -3,7 +3,7 @@ title: "7 Designer Bags I Would Never Ever Buy"
 description: "Not all Designer Bags are made to be coveted by simply everybody, not all can be universally loved and, although some designer bags you’ll find on this…"
 url: "https://bags.allwomenstalk.com/designer-bags-i-would-never-ever-buy/"
 category: "bags"
-last_updated: "2024-06-04"
+last_updated: "2026-12-24"
 ---
 
 # 7 Designer Bags I Would Never Ever Buy
@@ -53,8 +53,6 @@ Nope, it’s not a complimentary gift for people who spend more than 300 bucks o
 Okay… well, as much as I love Marc, his totally awesome style and, of course, his designs, I must admit he had really taken it too far this time! What the heck is this? You know, I never thought designer bags would deserve to be called ugly, yet alone “fugly” but this one is just beyond fugly! It’s like a intergalactic fugly queen of all fugly bags in the universe! Now, could you even think of an outfit to go with it? I doubt I have anything in my closet that could match its ugliness and, believe me, I’m still holding on to some totally ridiculous outfits that date back from my crazy teenage days!
 
 Are there any particular designer bags you dislike to the point where you start questioning your own taste or sanity? I believe many people simply can’t understand why I can’t see the beauty in some of these famous, very popular designer bags and, as for the rest of the bags on this list… well, I bet you’ll understand why they deserved to be included.
-
-Top Image Source: [weheartit.com](https://weheartit.com/entry/15485046)
 
 ## Related Posts
 
